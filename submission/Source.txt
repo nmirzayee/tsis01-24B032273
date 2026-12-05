@@ -1,0 +1,3 @@
+Repository: https://github.com/nmirzayee/tsis01-24B032273
+Vibe platform: Bolt.new
+Vibe platform project: PASTE-YOUR-BOLT-PROJECT-LINK-HERE

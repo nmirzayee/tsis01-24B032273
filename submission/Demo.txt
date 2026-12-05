@@ -1,0 +1,7 @@
+URL: https://mirzayee.site.je
+Commit: v1.0
+Test credentials: not required
+Known limitations:
+- InfinityFree free hosting can be slow and may show a browser check on the first visit.
+- Kazakh and Russian text is applied with JavaScript; without JavaScript the page shows English.
+- Only two projects so far (this website and my GitHub profile).
