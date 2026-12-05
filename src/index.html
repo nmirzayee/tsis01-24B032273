@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A multilingual personal portfolio for a KBTU university student." data-i18n="meta.description" data-i18n-attr="content">
+    <title data-i18n="meta.title">KBTU student portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#intro" aria-label="KBTU student portfolio" data-i18n-aria-label="meta.brandAria">
+          <span class="brand-mark" aria-hidden="true">/</span>
+          <span data-i18n="brand.name">—</span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-i18n-aria-label="nav.label">
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+          <a href="#activities" data-i18n="nav.activities">Activities</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#plans" data-i18n="nav.plans">Plans</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+          <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="language-switcher" role="group" aria-label="Language selection" data-i18n-aria-label="language.label">
+            <button type="button" data-testid="lang-kk" data-language="kk" aria-pressed="false">KK</button>
+            <button type="button" data-testid="lang-ru" data-language="ru" aria-pressed="false">RU</button>
+            <button type="button" data-testid="lang-en" data-language="en" aria-pressed="true">EN</button>
+          </div>
+          <button class="menu-toggle" type="button" data-testid="menu" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-i18n-aria-label="a11y.openMenu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-shell" data-section="intro" id="intro">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="hero.eyebrow">KBTU / personal portfolio</span></p>
+            <h1><span data-i18n="hero.greeting">Hello, I’m</span><br><span class="accent-text" data-i18n="profile.name">—</span></h1>
+            <p class="hero-role" data-i18n="profile.role">—</p>
+            <p class="hero-summary" data-i18n="hero.summary">A place for my education, interests, projects, and the direction I’m taking next.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects" data-i18n="hero.primaryAction">Explore projects</a>
+              <a class="text-link" href="#contact"><span data-i18n="hero.secondaryAction">Get in touch</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <figure class="portrait-card" data-reveal>
+            <div class="portrait-frame">
+              <img src="images/profile.jpg" width="480" height="600" alt="Portrait of Nematullah Mirzayee" data-i18n="profile.photoAlt" data-i18n-attr="alt">
+            </div>
+            <figcaption><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.caption">Student · KBTU</span></figcaption>
+          </figure>
+        </div>
+        <div class="hero-index" aria-hidden="true">01—08</div>
+      </section>
+
+      <section class="section-shell section-light" data-section="education" id="education">
+        <div class="container section-grid">
+          <div class="section-intro" data-reveal>
+            <p class="section-number">01</p>
+            <h2 data-i18n="education.title">Education</h2>
+            <p data-i18n="education.intro">The foundations that shaped the way I learn and work.</p>
+          </div>
+          <div class="content-stack" data-reveal>
+            <article class="education-card">
+              <div class="card-meta"><span data-i18n="education.currentLabel">Current</span><span data-i18n="education.currentPeriod">—</span></div>
+              <h3 data-i18n="education.currentTitle">Kazakh-British Technical University</h3>
+              <p data-i18n="profile.role">—</p>
+              <div class="card-rule"></div>
+              <div class="card-meta"><span data-i18n="education.previousLabel">Previous</span><span data-i18n="education.previousCity">—</span></div>
+              <h3 data-i18n="education.previousTitle">—</h3>
+              <p data-i18n="education.previousDescription">High school education and the first steps toward my academic path.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell" data-section="subjects" id="subjects">
+        <div class="container section-grid">
+          <div class="section-intro" data-reveal>
+            <p class="section-number">02</p>
+            <h2 data-i18n="subjects.title">Subjects</h2>
+            <p data-i18n="subjects.intro">A small selection of the areas I’m studying at KBTU.</p>
+          </div>
+          <div class="subject-list" data-reveal>
+            <article class="subject-item"><span class="item-index">01</span><div><h3 data-i18n="subjects.one.title">—</h3><p data-i18n="subjects.one.description">—</p></div></article>
+            <article class="subject-item"><span class="item-index">02</span><div><h3 data-i18n="subjects.two.title">—</h3><p data-i18n="subjects.two.description">—</p></div></article>
+            <article class="subject-item"><span class="item-index">03</span><div><h3 data-i18n="subjects.three.title">—</h3><p data-i18n="subjects.three.description">—</p></div></article>
+            <article class="subject-item"><span class="item-index">04</span><div><h3 data-i18n="subjects.four.title">—</h3><p data-i18n="subjects.four.description">—</p></div></article>
+            <article class="subject-item"><span class="item-index">05</span><div><h3 data-i18n="subjects.five.title">—</h3><p data-i18n="subjects.five.description">—</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell section-light" data-section="activities" id="activities">
+        <div class="container section-grid">
+          <div class="section-intro" data-reveal>
+            <p class="section-number">03</p>
+            <h2 data-i18n="activities.title">Activities</h2>
+            <p data-i18n="activities.intro">What I make time for beyond the classroom.</p>
+          </div>
+          <div class="activity-panel" data-reveal>
+            <ul class="activity-list">
+              <li><span aria-hidden="true">/</span><span data-i18n="activities.one">—</span></li>
+              <li><span aria-hidden="true">/</span><span data-i18n="activities.two">—</span></li>
+              <li><span aria-hidden="true">/</span><span data-i18n="activities.three">—</span></li>
+              <li><span aria-hidden="true">/</span><span data-i18n="activities.four">—</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell" data-section="projects" id="projects">
+        <div class="container section-grid">
+          <div class="section-intro" data-reveal>
+            <p class="section-number">04</p>
+            <h2 data-i18n="projects.title">Projects</h2>
+            <p data-i18n="projects.intro">Selected work and ideas I’ve brought into practice.</p>
+          </div>
+          <div class="project-list" data-reveal>
+            <article class="project-card"><div class="project-topline"><span class="project-index">01</span><span class="project-type">GitHub</span></div><h3 data-i18n="projects.one.title">—</h3><p data-i18n="projects.one.description">—</p><a class="project-link" href="https://github.com/nmirzayee/tsis01-24B032273" target="_blank" rel="noopener noreferrer" data-i18n="projects.publicLabel">Open on GitHub</a></article>
+            <article class="project-card"><div class="project-topline"><span class="project-index">02</span><span class="project-type">GitHub</span></div><h3 data-i18n="projects.two.title">—</h3><p data-i18n="projects.two.description">—</p><a class="project-link" href="https://github.com/nmirzayee" target="_blank" rel="noopener noreferrer" data-i18n="projects.publicLabel">Open on GitHub</a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell section-light" data-section="plans" id="plans">
+        <div class="container plans-grid">
+          <div data-reveal><p class="section-number">05</p><h2 data-i18n="plans.title">Future plans</h2></div>
+          <div class="plan-statement" data-reveal><p data-i18n="plans.text">—</p></div>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section" data-section="contact" id="contact">
+        <div class="container contact-grid">
+          <div data-reveal><p class="section-number">06</p><p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="contact.eyebrow">Open to a conversation</span></p><h2 data-i18n="contact.title">Let’s connect.</h2><p class="contact-copy" data-i18n="contact.text">For university, collaboration, or a thoughtful exchange, you can reach me here.</p></div>
+          <div class="contact-list" data-reveal>
+            <a class="contact-row" href="https://github.com/nmirzayee" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.githubLabel">GitHub</span><span>github.com/nmirzayee ↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section" data-section="privacy" id="privacy">
+        <div class="container privacy-inner"><span class="privacy-label" data-i18n="privacy.label">Privacy</span><p data-i18n="privacy.text">This portfolio does not collect personal information or use tracking tools.</p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><span data-i18n="footer.copyright">KBTU student / KBTU</span><a href="#privacy" data-i18n="footer.privacy">Privacy</a><span data-i18n="footer.note">Built with clarity.</span></div>
+    </footer>
+
+    <script src="js/translations.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
