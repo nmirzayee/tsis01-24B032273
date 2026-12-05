@@ -1,0 +1,26 @@
+%% Use-case diagram: personal website of Nematullah Mirzayee
+flowchart LR
+  V((Visitor))
+  R((Recruiter))
+  subgraph Site["Personal website (kk / ru / en)"]
+    UC1([Read introduction])
+    UC2([Switch language KK / RU / EN])
+    UC3([View education and subjects])
+    UC4([View activities and achievements])
+    UC5([Open GitHub projects])
+    UC6([Read future plans])
+    UC7([Contact via GitHub])
+    UC8([Read privacy statement])
+    UC9([Open mobile menu])
+  end
+  V --> UC1
+  V --> UC2
+  V --> UC3
+  V --> UC4
+  V --> UC8
+  V --> UC9
+  R --> UC3
+  R --> UC5
+  R --> UC6
+  R --> UC7
+  UC9 -.includes.-> UC2

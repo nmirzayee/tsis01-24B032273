@@ -1,0 +1,17 @@
+%% Sequence diagram: switching language
+sequenceDiagram
+  actor U as Visitor
+  participant B as Language button
+  participant I as i18n.js
+  participant T as translations.js
+  participant D as DOM
+  participant S as localStorage
+  U->>B: click "RU" (data-testid="lang-ru")
+  B->>I: setLang("ru")
+  I->>T: get translations["ru"]
+  T-->>I: key/value strings
+  I->>D: replace text of every [data-i18n] element
+  I->>D: set <html lang="ru"> and <title>
+  I->>S: save lang = "ru"
+  D-->>U: page shown in Russian
+  Note over U,S: On next visit i18n.js reads localStorage and applies the saved language

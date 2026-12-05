@@ -1,0 +1,37 @@
+%% Component / class diagram
+classDiagram
+  class IndexHTML {
+    header: nav, language buttons, menu button
+    main: 8 sections with data-section
+    footer
+  }
+  class StyleCSS {
+    CSS variables (colors, spacing)
+    mobile-first layout
+    media queries 768px, 1024px
+    prefers-reduced-motion
+  }
+  class I18n {
+    -currentLang: string
+    +init()
+    +setLang(code)
+    +applyTranslations()
+    +updateHtmlLang()
+  }
+  class Translations {
+    +kk: object
+    +ru: object
+    +en: object
+  }
+  class Main {
+    +toggleMenu()
+    +revealOnScroll()
+  }
+  class LocalStorage {
+    lang
+  }
+  IndexHTML --> StyleCSS : styled by
+  IndexHTML --> I18n : loads
+  IndexHTML --> Main : loads
+  I18n --> Translations : reads
+  I18n --> LocalStorage : saves / reads
