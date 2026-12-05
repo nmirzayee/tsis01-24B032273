@@ -14,7 +14,8 @@ stage: debugging
 ## Output used
 
 ## Problems found
-
+can't cover kazakh language 
+i solved that
 ## Changes made
 
 ## Verification sources
