@@ -1,1 +1,21 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+test_id	ac_id	category	steps	expected	actual	result	date	evidence	fix
+T-01	AC-01	language	Open https://mirzayee.site.je, click RU	All headings text buttons and the tab title are in Russian				docs/evidence/t01-ru.png	
+T-02	AC-02	language	Click KK, scroll through all sections	All text is in Kazakh with correct letters (ә ғ қ ң ө ұ ү і)				docs/evidence/t02-kk.png	
+T-03	AC-02	language	Click KK, RU, EN; after each, run document.documentElement.lang in DevTools Console	Prints "kk", "ru", "en"				docs/evidence/t03-htmllang.png	
+T-04	AC-03	language	Click RU, then reload the page (F5)	Page opens again in Russian				docs/evidence/t04-reload.png	
+T-05	AC-04	navigation	Click every menu link (Education Subjects Activities Projects Plans Contact Privacy)	Page scrolls to the right section each time; Education shows KBTU major and Sayed Jamaladin High School Kabul				docs/evidence/t05-nav.png	
+T-06	AC-05	content	Open Activities in all 3 languages	Football volleyball swimming, volunteering + Peace Ambassador, reading, English/TOEFL are listed in each language				docs/evidence/t06-activities.png	
+T-07	AC-06	links	Click both Open on GitHub links in Projects and the GitHub link in Contact	GitHub pages open over https in a new tab; no 404				docs/evidence/t07-links.png	
+T-08	AC-07	privacy	Press Ctrl+F on the site and search for digits of a phone number, "@", "address"	No phone number address or personal email appears; only the GitHub link				docs/evidence/t08-privacy.png	
+T-09	AC-08	responsive	DevTools device mode, width 375 px; scroll the whole page	No horizontal scrolling; all text readable; photo fits				docs/evidence/t09-375.png	
+T-10	AC-08	responsive	At 375 px tap the menu button, then tap Plans	Menu opens with all links; language buttons visible; menu closes after tapping a link				docs/evidence/t10-menu.png	
+T-11	AC-09	privacy	Open the Privacy section in KK RU EN	Privacy statement explains what is published and omitted in each language				docs/evidence/t11-privacy-text.png	
+T-12		accessibility	Use only the Tab key from the top of the page, press Enter on links and buttons	Skip link appears first; every link and button gets a visible focus outline and works with Enter				docs/evidence/t12-keyboard.png	
+T-13		accessibility	Run Lighthouse (DevTools > Lighthouse > Mobile) on the live site	Accessibility score >= 90; images have alt text				docs/evidence/t13-lighthouse.png	
+T-14		performance	Same Lighthouse report	Performance score >= 80 (NFR-06)				docs/evidence/t13-lighthouse.png	
+T-15		security	Open http://mirzayee.site.je (without s)	Browser is redirected to https:// and shows the padlock				docs/evidence/t15-https.png	
+T-16		validation	Run https://validator.w3.org/nu/?doc=https://mirzayee.site.je (or upload index.html)	No errors (warnings allowed)				docs/evidence/t16-w3c.png	
+T-17		browser	Open the site on a real phone (mobile browser) and in a second desktop browser (Firefox or Edge)	Layout language switching and menu work in both				docs/evidence/t17-phone.jpg	
+T-18		peer	A classmate uses the site on their phone for 5 min: switch language, find education, open GitHub	Classmate completes all tasks; feedback recorded in 04_testing.md				docs/evidence/t18-peer.jpg	
+
