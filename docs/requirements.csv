@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Switching language updates the html lang attribute and the chosen language is remembered on the next visit,medium,2
+FR-03,FR,,Home page shows a short introduction with name photo and one-line professional goal,high,1
+FR-04,FR,,Education section shows KBTU the major Software Engineering and Computer Science and the previous high school,high,1
+FR-05,FR,,Subjects section lists completed subjects with an accurate short description of each,high,1
+FR-06,FR,,Activities section shows hobbies volunteering and achievements,high,1
+FR-07,FR,,Projects section shows projects and links to the public GitHub profile,high,1
+FR-08,FR,,Plans section describes future study and career plans,medium,1
+FR-09,FR,,Contact section gives a professional contact link without phone number or address,high,1
+FR-10,FR,,Privacy section states what personal data is published and what is deliberately omitted,high,1
+FR-11,FR,,Navigation menu links to every section and collapses into a menu button on small screens,high,2
+FR-12,FR,,Sections fade in on scroll and animations are disabled when the visitor prefers reduced motion,low,2
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling at 375 px,high,2
+NFR-02,NFR,,"Accessibility: semantic landmarks, alt text on every image, keyboard-operable controls, WCAG AA contrast, Lighthouse accessibility score of 90 or more",high,2
+NFR-03,NFR,,Usability: language buttons and navigation are reachable in one click or tap from any section,high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or private photos are published",high,1
+NFR-05,NFR,,"Security: site is served only over HTTPS, HTTP redirects to HTTPS, no http assets and no secrets in the repository",high,2
+NFR-06,NFR,,Performance: Lighthouse mobile performance score of 80 or more and every image under 200 KB,medium,2
+NFR-07,NFR,,Maintainability: plain HTML CSS and JavaScript with no build step and all translations kept in one file,medium,1
+NFR-08,NFR,,Encoding: all files are UTF-8 and Kazakh and Cyrillic characters display correctly on the deployed site,high,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text, buttons and the page title are in Russian",high,1
+US-02,US,FR-01,As a Kazakh-speaking visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given any section, When I select KK, Then all visible text is in Kazakh and the html lang attribute is kk",high,1
+US-03,US,FR-02,As a returning visitor I want the site to remember my language,medium,2
+AC-03,AC,US-03,"Given I selected EN earlier, When I reload the page, Then the page opens in English",medium,2
+US-04,US,FR-04,As a recruiter I want to see the student's education quickly,high,1
+AC-04,AC,US-04,"Given the home page, When I click Education in the navigation, Then the page scrolls to the section showing KBTU, the major and the high school",high,1
+US-05,US,FR-06,As a visitor I want to learn about the student's hobbies and volunteering,medium,1
+AC-05,AC,US-05,"Given the activities section, When I view it, Then football, reading, volunteering and the Peace Ambassador certificate are listed",medium,1
+US-06,US,FR-07,As a recruiter I want to open the student's code,high,1
+AC-06,AC,US-06,"Given the projects section, When I click the GitHub link, Then github.com/nmirzayee opens over HTTPS in a new tab",high,1
+US-07,US,FR-09,As a visitor I want to contact the student without seeing private data,high,1
+AC-07,AC,US-07,"Given the contact section, When I view it, Then a GitHub link is shown and no phone number or address appears anywhere on the site",high,1
+US-08,US,FR-11,As a mobile visitor I want to navigate and switch language on my phone,high,2
+AC-08,AC,US-08,"Given a 375 px wide screen, When I tap the menu button, Then the section links and language buttons appear and the page has no horizontal scrolling",high,2
+US-09,US,FR-10,As a visitor I want to know what personal data the site publishes,medium,1
+AC-09,AC,US-09,"Given any language, When I open the privacy section, Then it explains what is published and what is omitted in that language",medium,1
