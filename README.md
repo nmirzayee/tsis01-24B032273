@@ -7,9 +7,9 @@ KBTU, Software Engineering and Computer Science
 
 ## Links
 
-- Website: https://student-portfolio-we-0uxy.bolt.host
+- Website: https://mirzayee.site.je/
 - Repository: https://github.com/nmirzayee/tsis01-24B032273
-- Vibe-coding platform: Bolt.new, project: https://
+- Vibe-coding platform: Bolt.new, project: https://student-portfolio-we-0uxy.bolt.host
 
 ## Scope
 
